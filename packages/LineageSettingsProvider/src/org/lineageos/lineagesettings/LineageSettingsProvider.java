@@ -91,8 +91,6 @@ public class LineageSettingsProvider extends ContentProvider {
     @Override
     public boolean onCreate() {
         if (LOCAL_LOGV) Log.d(TAG, "Creating LineageSettingsProvider");
-        
-        Process.setThreadAffinity(Process.myPid(), 1);
 
         mUserManager = UserManager.get(getContext());
 
